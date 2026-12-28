@@ -1,15 +1,17 @@
-# Emergency & Health App — Academic Project Repository
+# Emergency & Health App — Academic Project
 
-This repository preserves the planning and collaboration structure for a proposed cross-platform emergency and health application developed as a team academic project in September–October 2025.
+**Proposed mission:** make essential emergency-support options and basic health information easier to access through a simple mobile experience.
 
-## Project concept
+**Purpose:** document a team project proposal for an application that would bring emergency contacts and health-information resources together. The intended outcome was a clear, accessible starting point for users seeking help or reliable basic information.
 
-The proposal covered two main areas:
+## Intended users and proposed scope
+
+The original concept covered two areas:
 
 - **Emergency support:** quick access to emergency contacts and a proposed location-sharing flow.
 - **Health information:** curated health tips and wellness resources.
 
-These are project goals, not verified working features. The current repository does not contain a runnable Android application or implemented emergency/health modules.
+These are proposed goals, not verified working features. The repository does not currently contain a runnable Android application or implemented emergency/health modules.
 
 ## Team and responsibilities
 
@@ -21,7 +23,7 @@ The original project README records the following team roles:
 - Archie — Network Architect
 - Itumeleng — Emergency Module Developer and QA Lead
 
-## Planned delivery timeline
+## Original academic timeline
 
 **30 September – 10 October 2025**
 
@@ -32,9 +34,19 @@ The original project README records the following team roles:
 
 ## Repository status
 
-The repository currently contains a project overview and folder placeholders for source modules, wireframes, planning documents, and a network diagram. Several of those placeholders are empty, and the repository does not currently provide the source code, wireframes, charter, stakeholder update, or network diagram needed to demonstrate an implemented application.
+The repository currently contains a project overview and folder placeholders for source modules, wireframes, planning documents, and a network diagram. Several placeholders are empty. The source code, wireframes, charter, stakeholder update, and network diagram needed to demonstrate an implemented application are not currently present.
 
-It is retained as an academic project record. Do not treat the proposed offline support, location sharing, emergency dialling, or health content as completed software functionality.
+This repository is therefore an **academic project record and proposal**, not a functioning emergency service. Do not rely on it for emergency assistance or treat proposed offline support, location sharing, emergency dialling, or health content as completed software.
+
+## Recovery and delivery roadmap
+
+| Stage | Intended outcome | Completion evidence |
+| --- | --- | --- |
+| 1. Recover project artefacts | Restore the original team deliverables and clarify the intended architecture. | Source project, charter, wireframes, and network diagram are present and reviewed. |
+| 2. Re-establish a runnable app | Build a minimal mobile application shell. | App builds and launches on a documented Android environment. |
+| 3. Implement information features | Add reviewed health information and emergency-contact access. | Content sources, review process, and tested navigation are documented. |
+| 4. Review safety and privacy | Ensure sensitive flows are consent-based and clearly explained. | Privacy, permissions, accessibility, and emergency-use limitations are reviewed. |
+| 5. Test and demonstrate | Verify the implemented scope with realistic test cases. | Test evidence, screenshots, build instructions, and known limitations are recorded. |
 
 ## Suggested recovery work
 
@@ -42,4 +54,4 @@ It is retained as an academic project record. Do not treat the proposed offline 
 2. Restore the actual wireframes and network diagram.
 3. Add the completed project charter and stakeholder records.
 4. Document build instructions, supported Android versions, and tested features.
-5. Add screenshots or a short demonstration only after the app is runnable.
+5. Add screenshots or a demonstration only after the app is runnable.
