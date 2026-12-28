@@ -73,3 +73,11 @@ This is a recovery-first academic repository. Before adding implementation, iden
 ## Licence
 
 No licence file is currently present. All rights remain with the respective rights holders; do not assume permission to reuse or redistribute this project until a licence is added.
+
+## Project documentation
+
+- [Mission](MISSION.md) — purpose, audience and success criteria.
+- [Roadmap](ROADMAP.md) — staged priorities and acceptance criteria.
+- [Architecture](ARCHITECTURE.md) — current technical baseline and proposed direction.
+- [Changelog](CHANGELOG.md) — verified project changes.
+- [Contributing](CONTRIBUTING.md) — contribution and verification guidance.
