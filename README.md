@@ -1,3 +1,11 @@
+![EMERGENCY & HEALTH APP](https://capsule-render.vercel.app/api?type=waving&height=190&color=0%3A3f1d2e%2C100%3Abe123c&text=EMERGENCY%20%26%20HEALTH%20APP&fontColor=ffffff&fontSize=32&fontAlignY=36&desc=Academic%20team%20project%20%C2%B7%20Recovery-first%20record&descAlignY=58&descSize=14)
+
+<p align="center"><img src="https://img.shields.io/badge/PROJECT%20STATUS-PROJECT%2520RECORD%2520%C2%B7%2520SOURCE%2520ARTEFACTS%2520NOT%2520PRESENT-blueviolet?style=for-the-badge" alt="Project status" /> <img src="https://img.shields.io/github/last-commit/WreAckLes/EmergencyHeatlthApp?style=for-the-badge&color=0ea5e9" alt="Last commit" /></p>
+
+<p align="center"><strong>Concept documentation · Team project record</strong></p>
+
+
+---
 # Emergency & Health App — Academic Project
 
 **Proposed mission:** make essential emergency-support options and basic health information easier to access through a simple mobile experience.
